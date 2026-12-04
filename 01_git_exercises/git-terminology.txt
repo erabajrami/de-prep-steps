@@ -2,3 +2,6 @@ git clone <github-link-here> - makes a local copy of the remote repo at the spec
 git status - shows the state of files in our working directory and staging area
 git add <file-name> - adds a file from the working directory to the staging area
 git commit -m "<message-here>" - makes a commit including all changes in the staging area
+git log - displays the commit history of the repository
+git push origin main - uploads local commits from the main branch to the remote repository
+git pull origin main - downloads and integrates changes from the remote main branch into the local branch
